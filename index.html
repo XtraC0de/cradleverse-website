@@ -57,16 +57,14 @@ html{scroll-behavior:smooth}
 
 .hero-in{max-width:none;padding:0 clamp(16px,3vw,44px)}
 @media (min-width:721px){
-.hero{padding-top:clamp(14px,2.6vh,36px)}
-.hero-copy{max-width:none}
-.hero h1{white-space:nowrap;font-size:clamp(30px,min(4.7vw,8vh),68px)!important;margin-bottom:clamp(10px,2vh,22px)}
-.hero-copy p{display:none;max-width:760px}
-.cast{--H:clamp(230px,calc(100svh - 113px - 235px),38vw);margin-top:clamp(10px,2vh,28px)}
+.hero{padding-top:clamp(12px,2.2vh,30px)}
+.hero-copy{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(24px,4vw,64px);align-items:center}
+.hero-copy>div:first-child,.hero-copy>h1{grid-column:1/-1}
+.hero h1{white-space:nowrap;font-size:clamp(30px,min(4.7vw,8vh),68px)!important;margin-bottom:clamp(8px,1.6vh,18px)!important}
+.hero-copy p{max-width:min(980px,100%)!important;font-size:clamp(15px,min(1.5vw,2.6vh),19px)!important;line-height:1.5!important}
+.hero-copy>div:last-child{margin-top:0!important;flex-wrap:nowrap!important}
+.cast{--H:clamp(230px,calc(100svh - 113px - 215px),34vw);margin-top:clamp(6px,1.4vh,20px)}
 .cast-cap{display:none}
-}
-@media (min-width:721px) and (min-height:840px){
-.hero-copy p{display:block}
-.cast{--H:clamp(260px,calc(100svh - 113px - 380px),38vw)}
 }
 </style>
 </head>
