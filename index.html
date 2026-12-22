@@ -43,7 +43,7 @@ html{scroll-behavior:smooth}
 .hero-in{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,48px);box-sizing:border-box;position:relative}
 .hero-copy{position:relative;z-index:5;max-width:700px}
 .cast-africa{position:absolute;right:-40px;top:-40px;width:min(60%,520px);opacity:.28;pointer-events:none}
-.cast{--H:clamp(250px,29vw,520px);position:relative;height:calc(var(--H) * 1.04);margin:clamp(-10px,0vw,10px) 0 0;overflow:hidden}
+.cast{--H:clamp(250px,29vw,520px);position:relative;height:calc(var(--H) * 1.04);margin:clamp(-10px,0vw,10px) 0 0;overflow:visible}
 .cast-glow{position:absolute;inset:auto 0 0 0;height:85%;background:radial-gradient(40% 55% at 22% 80%,rgba(242,178,30,.30),transparent 70%),radial-gradient(38% 50% at 55% 85%,rgba(37,176,95,.26),transparent 70%),radial-gradient(34% 50% at 85% 80%,rgba(224,67,43,.28),transparent 70%)}
 .cast-floor{position:absolute;left:0;right:0;bottom:0;height:7%;background:linear-gradient(#000,#0d0a06);border-top:2px solid #F2B21E}
 .cf{position:absolute;bottom:4%;left:var(--x);height:calc(var(--H) * var(--r));width:auto;transform:translateX(-50%) scaleX(var(--f));transform-origin:50% 100%;opacity:0;animation:cin .8s cubic-bezier(.2,.7,.2,1) var(--d) forwards,cbob 6s ease-in-out calc(var(--d) + .8s + var(--b)) infinite;filter:drop-shadow(0 14px 18px rgba(0,0,0,.55));user-select:none;-webkit-user-drag:none}
@@ -69,8 +69,12 @@ html{scroll-behavior:smooth}
 
 .kg{height:calc(var(--H) * var(--r) * .98);filter:brightness(.95) saturate(1) drop-shadow(0 10px 22px rgba(0,0,0,.6))}
 
-@media (min-width:721px){.kg{height:calc(var(--H) * var(--r) * .84);filter:drop-shadow(0 12px 26px rgba(0,0,0,.65))}.cast-africa{right:1%;top:-30px;width:min(46%,560px);opacity:.34}}
+@media (min-width:721px){.kg{height:calc(var(--H) * var(--r) * 1.0);filter:drop-shadow(0 12px 26px rgba(0,0,0,.65))}.cast-africa{right:1%;top:-30px;width:min(46%,560px);opacity:.34}}
 @media (max-width:720px){.kg{z-index:2;bottom:9%;height:calc(var(--H) * var(--r) * .86)}}
+
+.hero-copy h1,.hero-copy p{text-shadow:0 2px 18px rgba(0,0,0,.85),0 0 4px rgba(0,0,0,.6)}
+.hero-copy,.hero h1{position:relative;z-index:6}
+.cast-glow,.cast-floor{pointer-events:none}
 </style>
 </head>
 <body style="margin:0;background:#000">
