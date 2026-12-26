@@ -10,6 +10,10 @@
 .exec-vision{margin:36px 0 0;padding:26px 0 0;border-top:1px solid #2A251D;max-width:600px}
 .exec-vision h3{font-family:Fredoka,sans-serif;font-weight:600;font-size:22px;color:#25B05F;margin:0 0 10px}
 .exec-vision p{margin:0;font-size:clamp(20px,2vw,25px);line-height:1.45;color:#F1E9D8;text-wrap:pretty}
+.exec-link{display:inline-flex;align-items:center;gap:10px;min-height:44px;margin-top:20px;font-weight:700;font-size:17px;color:#F1E9D8;text-decoration:none;border-bottom:2px solid #F2B21E}
+.exec-link svg{width:20px;height:20px;fill:#F2B21E}
+.exec-link:hover{color:#F2B21E}
+.exec-vision{margin-top:30px!important}
 /* portrait */
 .wp{--c:#F2B21E;position:relative;width:100%;max-width:500px;justify-self:center}
 .wp-frame{position:relative;aspect-ratio:2/3;border-radius:22px;overflow:hidden;background:#14110C;isolation:isolate}
