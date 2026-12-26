@@ -2,7 +2,7 @@
 .ld-hero{background:radial-gradient(90% 120% at 20% 100%,#1b140a 0,#000 70%);padding:clamp(32px,4vw,52px) 0 clamp(56px,8vw,112px)}
 .ld-h1{font-family:Fredoka,sans-serif;font-weight:700;font-size:clamp(38px,6vw,72px);line-height:1.04;letter-spacing:.02em;text-transform:uppercase;margin:0;color:#F1E9D8}
 .ld-list{display:grid;gap:clamp(72px,10vw,140px);margin-top:clamp(28px,3vw,44px)}
-.exec{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,88px);align-items:center}
+.exec{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,88px);align-items:start}
 .exec-name{font-family:Fredoka,sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,54px);line-height:1.06;margin:0;color:#F1E9D8;text-wrap:balance}
 .exec-role{font-weight:700;font-size:clamp(16px,1.6vw,19px);color:#F2B21E;margin:12px 0 0}
 .exec-bio{margin:28px 0 0;display:grid;gap:16px;max-width:600px}
@@ -47,3 +47,4 @@
 @media (max-width:700px){.exec,.ld-pre{grid-template-columns:1fr}.wp{max-width:440px}.exec{align-items:start}}
 @media (max-width:480px){.nav6 .nl{font-size:14.5px!important;padding:0 5px!important}.nav6 ul{gap:0!important}}
 @media (prefers-reduced-motion:reduce){.wp-frame img.is-in{-webkit-mask-image:none;mask-image:none;animation:none}.wp::before{transition:none}.wp.is-playing .wp-dots button[aria-pressed=true]::after{animation:none}}
+@media (min-width:701px){.exec .wp{position:sticky;top:24px}}
