@@ -115,7 +115,8 @@ html{scroll-behavior:smooth}
 .tl b{flex:1 1 250px;font-family:Fredoka,sans-serif;font-weight:600;font-size:21px}.tl span.w{flex:0 0 130px}.tl p{flex:2 1 300px;margin:0;font-size:16px;line-height:1.5;color:#CFC7B6}
 
 /* hero: hold together at every width, height and zoom level */
-.hero .cast-cap{position:relative;z-index:1;opacity:1;background:#0d0a06;color:#B9B1A1;text-align:center;font-size:13px;line-height:1.45;padding:10px 16px 12px;margin:0}
+.cast{clip-path:inset(-600px -100px 0 -100px)}
+.hero .cast-cap{position:static;opacity:1;background:#0d0a06;color:#B9B1A1;text-align:center;font-size:13px;line-height:1.45;padding:10px 16px 12px;margin:0}
 @media (min-width:721px){
 .hero .cast{--H:clamp(230px,calc((100svh - 378px) / 1.085),34vw);margin-top:calc(var(--H) * .085)}
 .hero .cast-cap{text-align:right;font-size:12px;padding:8px clamp(16px,3vw,44px) 10px}
