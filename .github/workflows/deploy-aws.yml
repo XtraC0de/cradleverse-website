@@ -1,0 +1,32 @@
+name: Publish website to AWS
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+concurrency:
+  group: publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the site is complete
+        run: |
+          for f in index.html engine.html leadership.html privacy.html 404.html; do test -s "$f"; done
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::058176128457:role/website-publisher
+          aws-region: us-east-1
+      - name: Copy films and pictures, then pages
+        run: |
+          B=s3://cradleverse-website-live
+          aws s3 sync assets "$B/assets" --no-progress
+          aws s3 sync . "$B" --no-progress --exclude "*" --include "*.html" --cache-control "public, max-age=300"
+          aws s3 sync . "$B" --no-progress --delete --exclude ".git/*" --exclude ".github/*" --exclude "CNAME" --exclude ".nojekyll" --exclude "README.md"
+      - name: Refresh the live site
+        run: aws cloudfront create-invalidation --distribution-id EC648CU949E5X --paths "/*" --query Invalidation.Status
