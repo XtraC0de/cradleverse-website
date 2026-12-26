@@ -116,6 +116,14 @@ html{scroll-behavior:smooth}
 
 /* hero: hold together at every width, height and zoom level */
 .cast{clip-path:inset(-600px -100px 0 -100px)}
+/* words stay clear of the map line */
+.hero-copy h1{width:fit-content;background:#000;padding-right:14px}.hero-copy p{width:fit-content;background:#000;padding-right:8px;box-sizing:content-box}.hero-copy a[style*="transparent"]{background:#000!important}
+/* map outline: rises above the characters into the black space on the right */
+@media (min-width:901px){.cast .cast-africa{right:-2%;top:-212px;width:min(39%,1000px);opacity:.5}}
+@media (min-width:901px) and (max-width:1700px){.cast .cast-africa{right:-5.5%}}
+@media (min-width:1200px){.hero-copy p{background:none;padding-right:0}}
+@media (min-width:721px) and (max-width:900px){.cast .cast-africa{right:-2%;top:-110px;width:46%;opacity:.45}}
+@media (max-width:720px){.cast .cast-africa{right:-6%;top:-150px;width:74%;opacity:.4}}
 .hero .cast-cap{position:static;opacity:1;background:#0d0a06;color:#B9B1A1;text-align:center;font-size:13px;line-height:1.45;padding:10px 16px 12px;margin:0}
 @media (min-width:721px){
 .hero .cast{--H:clamp(230px,calc((100svh - 378px) / 1.085),34vw);margin-top:calc(var(--H) * .085)}
