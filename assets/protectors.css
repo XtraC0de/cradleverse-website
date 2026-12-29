@@ -14,7 +14,7 @@
 .pm-spot small{display:block;font:500 13px/1.3 'DM Sans',sans-serif;color:#F2B21E}
 .pm-spot.on span{opacity:1;transform:translate(-50%,0)}
 .pm button:focus-visible{outline:3px solid #F2B21E;outline-offset:2px}
-.pm-faces{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin-top:22px}
+.pm-faces{display:grid;align-items:start;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin-top:22px}
 .pm-face{background:none;border:0;padding:0;color:#F1E9D8;font:600 15px/1.2 Fredoka,sans-serif;cursor:pointer;text-align:center}
 .pm-face img{width:100%;height:auto;aspect-ratio:1;border-radius:50%;display:block;margin-bottom:8px;border:3px solid transparent;transition:.2s}
 .pm-face small{display:block;font:400 13px/1.3 'DM Sans',sans-serif;color:#B9B1A1;margin-top:2px}

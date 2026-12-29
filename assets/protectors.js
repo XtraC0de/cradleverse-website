@@ -252,5 +252,6 @@ H.forEach((h,i)=>{
 $('pm-x').onclick=()=>card.close();$('pm-prev').onclick=()=>show(now-1);$('pm-next').onclick=()=>show(now+1);
 card.addEventListener('click',e=>e.target===card&&card.close());
 card.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(now+1);if(e.key==='ArrowLeft')show(now-1)});
-for(const h of H)if(h.ar){const p=new Image();p.src=base+h.id+'-cut.webp'}
+// Large pictures load only on screens that can hover, once the visitor comes near.
+if(matchMedia('(hover:hover) and (min-width:901px)').matches){const near=new IntersectionObserver(e=>{if(!e.some(x=>x.isIntersecting))return;near.disconnect();for(const h of H){const p=new Image();p.src=base+h.id+'-cut.webp'}},{rootMargin:'1200px'});near.observe(stage)}
 }
