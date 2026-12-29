@@ -4,7 +4,9 @@
 .pm-eb{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#F27A21}
 .pm h2{font:700 clamp(28px,4.8vw,54px)/1.08 Fredoka,sans-serif;text-transform:uppercase;letter-spacing:.03em;margin:14px 0 16px;text-wrap:balance}
 .pm-lead{font-size:clamp(17px,2.2vw,20px);line-height:1.6;color:#CFC7B6;max-width:760px}
-.pm-stage{position:relative;max-width:1680px;margin:clamp(34px,7vw,96px) auto 0;line-height:0}
+/* Poster, the hero who steps out and the row of faces fit on one screen together. */
+.pm-stage{position:relative;max-width:1680px;margin:34px auto 0;line-height:0}
+@media(min-width:901px){.pm-stage{width:min(100%,calc((100vh - 215px) / 1.14 * 2.098),1680px);width:min(100%,calc((100svh - 215px) / 1.14 * 2.098),1680px);min-width:640px;margin-top:max(34px,calc((100svh - 215px) * .13))}.pm-stage>.pm-base,.pm-lit{border-radius:18px}.pm-faces{max-width:1080px!important}.pm-face img{max-width:76px;margin-left:auto;margin-right:auto}}
 .pm-stage>img{width:100%;height:auto;display:block;transition:filter .3s}
 .pm-lit{position:absolute;inset:0;opacity:0;transition:opacity .25s;filter:brightness(1.18) saturate(1.1);-webkit-mask:radial-gradient(ellipse var(--rx,8%) var(--ry,46%) at var(--cx,50%) var(--cy,60%),#000 62%,transparent 100%);mask:radial-gradient(ellipse var(--rx,8%) var(--ry,46%) at var(--cx,50%) var(--cy,60%),#000 62%,transparent 100%)}
 .pm-stage.on .pm-base{filter:brightness(.42) saturate(.6)}
@@ -35,11 +37,11 @@
 .pm-nav button{min-height:48px;padding:0 20px;border-radius:999px;font:700 16px 'DM Sans',sans-serif;cursor:pointer;background:none;color:#F1E9D8;border:2px solid #F1E9D8}
 .pm-nav #pm-next{background:#F2B21E;border-color:#F2B21E;color:#000}
 .pm-x{position:absolute;right:14px;top:14px;z-index:2;width:46px;height:46px;border-radius:50%;border:0;background:#000b;color:#fff;font:400 28px/1 sans-serif;cursor:pointer}
-.pm-pop{position:absolute;bottom:-1%;left:0;width:auto!important;opacity:0;transform:translateY(5%) scale(.82);transform-origin:50% 100%;transition:none!important;pointer-events:none;filter:drop-shadow(0 18px 34px #000b);z-index:3}
+.pm-pop{position:absolute;left:0;width:auto!important;opacity:0;transform:translateY(5%) scale(.82);transform-origin:50% 100%;transition:none!important;pointer-events:none;filter:drop-shadow(0 18px 34px #000b);z-index:3}
 .pm-stage.cut .pm-pop{opacity:1;transform:none;transition:transform .32s cubic-bezier(.2,.9,.3,1.15),opacity .18s!important}
 .pm-stage.cut .pm-base{filter:brightness(.26) saturate(.5) blur(2px)}
 .pm-stage.cut .pm-lit,.pm-stage.on .pm-spot span{opacity:0}
-.pm-info{position:absolute;top:50%;width:min(360px,30%);transform:translateY(-50%);background:#14110Cf2;border-radius:20px;padding:22px 24px;line-height:1.5;font-size:16px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:4}
+.pm-info{position:absolute;top:50%;width:min(350px,38%);transform:translateY(-50%);background:#14110Cf2;border-radius:20px;padding:18px 22px;line-height:1.42;font-size:clamp(14px,2.1vh,16px);opacity:0;pointer-events:none;transition:opacity .2s;z-index:4}
 .pm-stage.on .pm-info{opacity:1}
 .pm-n{font:700 clamp(30px,3.2vw,46px)/1.05 Fredoka,sans-serif}.pm-role{font:600 18px/1.3 Fredoka,sans-serif;color:#CFC7B6}.pm-h{padding-top:10px}
 .pm-l{font:600 16px/1.3 Fredoka,sans-serif;color:#25B05F;padding-top:12px}.pm-l.w{color:#F27A21}

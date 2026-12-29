@@ -137,7 +137,7 @@ html{scroll-behavior:smooth}
 @media (min-width:1500px){.hero .cast{--H:clamp(230px,calc(100svh - 384px),34vw);margin-top:clamp(6px,1.4vh,20px)}}
 @supports not (height:1svh){@media (min-width:721px){.hero .cast{--H:clamp(230px,calc(100vh - 328px),34vw)}}}
 </style>
-<link rel="stylesheet" href="assets/leadership.css"><link rel="stylesheet" href="assets/protectors.css?v=2">
+<link rel="stylesheet" href="assets/leadership.css"><link rel="stylesheet" href="assets/protectors.css?v=3">
 <script>if(location.protocol==="http:"&&/(^|\.)cradleverse\.com$/.test(location.hostname))location.replace("https:"+location.href.slice(5))</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Cradleverse Studios", "url": "https://cradleverse.com/", "logo": "https://cradleverse.com/apple-touch-icon.png", "email": "hello@cradleverse.com", "sameAs": ["https://www.instagram.com/cradleversestudios/", "https://www.facebook.com/profile.php?id=61598316202439", "https://www.linkedin.com/company/cradleversestudios", "https://www.youtube.com/@cradleversestudios", "https://x.com/cradleversehq"], "slogan": "Africa, through our own eyes.", "description": "African animation studio making animated films and series with its own production system, the Cradleverse Engine.", "founder": {"@type": "Person", "name": "Zanorashe Abel Manzvera", "sameAs": "https://www.linkedin.com/in/zanorashe"}}</script>
 <style>.soc a:hover{border-color:#F2B21E!important;color:#F2B21E!important}.soc a:focus-visible{outline:3px solid #F2B21E;outline-offset:3px}</style></head>
@@ -194,5 +194,5 @@ var no='We could not send it. Please email hello@cradleverse.com.';
 f.addEventListener('submit',function(e){e.preventDefault();var d={};new FormData(f).forEach(function(v,k){d[k]=v});b.disabled=true;p.textContent='Sending…';
 fetch('https://ll2nybyv1g.execute-api.us-east-1.amazonaws.com/contact',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(r){p.textContent=r.message||no;if(r.ok)f.reset()}).catch(function(){p.textContent=no}).then(function(){b.disabled=false})})})();
 </script>
-<script>document.querySelectorAll('video').forEach(function(v){v.addEventListener('contextmenu',function(e){e.preventDefault()})})</script><script src="assets/protectors.js?v=2" defer></script></body>
+<script>document.querySelectorAll('video').forEach(function(v){v.addEventListener('contextmenu',function(e){e.preventDefault()})})</script><script src="assets/protectors.js?v=3" defer></script></body>
 </html>

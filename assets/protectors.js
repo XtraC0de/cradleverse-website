@@ -233,12 +233,14 @@ const base='assets/protectors/',$=i=>document.getElementById(i),stage=$('pm-stag
 let now=0;
 const spots=[],faces=[];
 const popIm=$('pm-pop'),info=$('pm-info'),q=c=>info.querySelector(c);
+// The head always stays inside the window: the hero shrinks when the top of the poster is scrolled away.
 // The hero steps out of the poster; the text stands on the side with more room.
 const pop=i=>{stage.classList.remove('cut');if(i<0)return;const h=H[i],W=stage.clientWidth,S=stage.clientHeight,cx=(h.box[0]+h.box[2]/2)/100*W;
- const fh=S*(h.sc||1.1),fw=h.ar?fh*h.ar:h.box[2]/100*W*1.1,x=Math.max(8,Math.min(W-fw-8,cx-fw/2)),pw=info.offsetWidth,right=x+fw+20+pw<W-8&&cx<W*.6;
+ const box=stage.getBoundingClientRect(),fh=Math.max(240,Math.min(S*(h.sc||1.1),box.bottom-12)),fw=h.ar?fh*h.ar:h.box[2]/100*W*1.1,L=12-box.left,R=innerWidth-box.left-28,x=Math.max(L,Math.min(R-fw,cx-fw/2)),pw=info.offsetWidth,right=x+fw+20+pw<R&&(cx<W*.6||x-20-pw<L);
  q('.pm-c').textContent=h.c;q('.pm-n').textContent=h.n;q('.pm-role').textContent=h.r;q('.pm-h').textContent=h.home;q('.pm-p').textContent=h.pw;q('.pm-w').textContent=h.pr;
- info.style.left=(right?x+fw+20:Math.max(8,x-20-pw))+'px';
- if(h.ar){popIm.src=base+h.id+'-cut.webp';popIm.style.height=fh+'px';popIm.style.left=x+'px';void popIm.offsetWidth;stage.classList.add('cut')}};
+ {const top=Math.max(8-box.top,-S*.12),end=Math.min(S,innerHeight-box.top-8),half=info.offsetHeight/2;info.style.top=Math.max(top+half,Math.min(end-half,(top+end)/2))+'px'}
+ info.style.left=(right?x+fw+20:Math.max(L,x-20-pw))+'px';
+ if(h.ar){popIm.src=base+h.id+'-cut.webp';popIm.style.height=fh+'px';popIm.style.left=x+'px';popIm.style.top=Math.max(8-box.top,S*1.01-fh)+'px';void popIm.offsetWidth;stage.classList.add('cut')}};
 const light=i=>{spots.forEach((s,k)=>s.classList.toggle('on',k===i));faces.forEach((s,k)=>s.classList.toggle('on',k===i));stage.classList.toggle('on',i>=0);
  if(i>=0){const b=H[i].box,s=lit.style;s.setProperty('--cx',b[0]+b[2]/2+'%');s.setProperty('--cy',b[1]+b[3]/2+'%');s.setProperty('--rx',b[2]*.72+'%');s.setProperty('--ry',b[3]*.66+'%')}pop(i)};
 const show=i=>{now=(i+H.length)%H.length;const h=H[now],im=$('pm-img');im.parentNode.classList.toggle('cut',!!h.ar);im.src=base+h.id+(h.ar?'-cut':'')+'.webp';if(!h.ar){im.width=h.w;im.height=h.ht}else{im.removeAttribute('width');im.removeAttribute('height')}im.alt=h.n+' from '+h.c;
