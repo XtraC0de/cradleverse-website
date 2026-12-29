@@ -82,7 +82,7 @@ const H=[
   "id": "adza",
   "n": "Adza",
   "c": "Gabon",
-  "r": "The shelter maker",
+  "r": "The keeper",
   "home": "She grows young trees and looks after everybody around her.",
   "pw": "Her arms and feet become living roots that hold and protect.",
   "pr": "She must stand on the earth, and letting go is hard for her.",
