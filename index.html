@@ -194,5 +194,5 @@ var no='We could not send it. Please email hello@cradleverse.com.';
 f.addEventListener('submit',function(e){e.preventDefault();var d={};new FormData(f).forEach(function(v,k){d[k]=v});b.disabled=true;p.textContent='Sending…';
 fetch('https://ll2nybyv1g.execute-api.us-east-1.amazonaws.com/contact',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(r){p.textContent=r.message||no;if(r.ok)f.reset()}).catch(function(){p.textContent=no}).then(function(){b.disabled=false})})})();
 </script>
-<script>document.querySelectorAll('video').forEach(function(v){v.addEventListener('contextmenu',function(e){e.preventDefault()})})</script><script src="assets/protectors.js?v=3" defer></script></body>
+<script>document.querySelectorAll('video').forEach(function(v){v.addEventListener('contextmenu',function(e){e.preventDefault()})})</script><script src="assets/protectors.js?v=4" defer></script></body>
 </html>
